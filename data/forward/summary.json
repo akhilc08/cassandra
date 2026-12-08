@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:20:02.068932+00:00",
+  "generated_at": "2026-12-08T02:05:53.622485+00:00",
   "mode": "shadow",
   "model": "gpt-5.6-luna",
   "min_volume": 20000.0,
@@ -24,13 +24,13 @@
     "look": "one confirmatory look when the primary population reaches 200 settled trades",
     "interim": true
   },
-  "last_decision_ts": "2026-12-07T08:19:53.086120+00:00",
+  "last_decision_ts": "2026-12-08T02:05:37.146006+00:00",
   "counts": {
-    "no_trade": 1367,
-    "settled": 421,
-    "open": 20
+    "no_trade": 1384,
+    "settled": 423,
+    "open": 23
   },
-  "n_decisions": 1808,
+  "n_decisions": 1830,
   "shadow": {
     "primary": {
       "population": "primary",
@@ -62,27 +62,27 @@
     },
     "all": {
       "population": "all",
-      "n_settled": 421,
-      "n_trades": 421,
-      "total_pnl": -9208.771778841297,
-      "roi": -0.21873567170644412,
-      "win_rate": 0.28741092636579574,
-      "roi_ci_low": -0.35057122642865457,
-      "roi_ci_high": -0.06553575058655683,
-      "brier_blend_traded": 0.22532589073634204,
-      "brier_market_traded": 0.16097815142517816,
-      "max_drawdown": 9603.470974597805,
-      "n_clusters": 359
+      "n_settled": 423,
+      "n_trades": 423,
+      "total_pnl": -9408.771778841297,
+      "roi": -0.22242959288040892,
+      "win_rate": 0.2860520094562648,
+      "roi_ci_low": -0.3551748339921576,
+      "roi_ci_high": -0.07320245089806868,
+      "brier_blend_traded": 0.22544255319148937,
+      "brier_market_traded": 0.1606017706855792,
+      "max_drawdown": 9685.904865154522,
+      "n_clusters": 361
     },
     "calibration": {
-      "n_resolved": 1761,
-      "brier_model": 0.28592392106757525,
-      "brier_market": 0.08183999943214083,
-      "n_in_band": 1115,
-      "brier_model_in_band": 0.310435067264574,
-      "brier_market_in_band": 0.12396292174887892
+      "n_resolved": 1769,
+      "brier_model": 0.2856211560203505,
+      "brier_market": 0.08158994714527981,
+      "n_in_band": 1121,
+      "brier_model_in_band": 0.3102654772524532,
+      "brier_market_in_band": 0.12348883563782337
     },
-    "n_open": 20
+    "n_open": 23
   },
   "official": {
     "primary": {
@@ -106,43 +106,43 @@
     "n_open": 0
   },
   "scan_health": {
-    "last_scan_ts": "2026-12-07T08:19:53.086120+00:00",
+    "last_scan_ts": "2026-12-08T02:05:37.146006+00:00",
     "hours_since_last_scan": 0.0,
     "last_status": "ok",
     "last_exit_code": 0,
     "runs_last_7d": 11,
     "failed_runs_last_7d": 0,
     "last_run": {
-      "ts": "2026-12-07T08:19:53.086120+00:00",
+      "ts": "2026-12-08T02:05:37.146006+00:00",
       "mode": "shadow",
       "exit_code": 0,
       "status": "ok",
       "window_lo": 12.0,
       "window_hi": 27.0,
       "scan_min_volume": 20000.0,
-      "n_raw": 105,
+      "n_raw": 192,
       "gamma_pages": 3,
       "gamma_truncated": false,
-      "n_candidates": 3,
-      "n_illiquid": 0,
+      "n_candidates": 26,
+      "n_illiquid": 4,
       "n_book_failed": 0,
       "n_market_failed": 0,
-      "n_forecast_attempted": 3,
-      "n_forecast_ok": 3,
+      "n_forecast_attempted": 22,
+      "n_forecast_ok": 22,
       "n_forecast_failed": 0,
-      "n_open": 1,
-      "n_no_trade": 2,
+      "n_open": 5,
+      "n_no_trade": 17,
       "wiki_days_ok": 10,
       "wiki_days_cached": 9,
       "wiki_days_failed": 0,
-      "coverage_gap_hours": 0.0,
-      "duration_s": 7.0,
+      "coverage_gap_hours": 2.76,
+      "duration_s": 15.2,
       "error": null
     },
     "evidence": {
       "last_wiki_days_ok": 10,
-      "decisions_last_14d": 398,
-      "decisions_with_evidence_last_14d": 398
+      "decisions_last_14d": 390,
+      "decisions_with_evidence_last_14d": 390
     }
   },
   "health": "ok",
