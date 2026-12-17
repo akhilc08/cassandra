@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:07:23.605121+00:00",
+  "generated_at": "2026-12-17T05:57:00.976655+00:00",
   "mode": "shadow",
   "model": "gpt-5.6-luna",
   "min_volume": 20000.0,
@@ -24,13 +24,13 @@
     "look": "one confirmatory look when the primary population reaches 200 settled trades",
     "interim": true
   },
-  "last_decision_ts": "2026-12-16T21:07:12.758727+00:00",
+  "last_decision_ts": "2026-12-17T05:56:50.850779+00:00",
   "counts": {
-    "no_trade": 1475,
+    "no_trade": 1478,
     "settled": 460,
     "open": 5
   },
-  "n_decisions": 1940,
+  "n_decisions": 1943,
   "shadow": {
     "primary": {
       "population": "primary",
@@ -75,9 +75,9 @@
       "n_clusters": 392
     },
     "calibration": {
-      "n_resolved": 1910,
-      "brier_model": 0.2850305366492147,
-      "brier_market": 0.08056613638743455,
+      "n_resolved": 1911,
+      "brier_model": 0.28489833856619573,
+      "brier_market": 0.0805240028780743,
       "n_in_band": 1208,
       "brier_model_in_band": 0.3094290562913907,
       "brier_market_in_band": 0.12249453849337748
@@ -106,43 +106,43 @@
     "n_open": 0
   },
   "scan_health": {
-    "last_scan_ts": "2026-12-16T21:07:12.758727+00:00",
+    "last_scan_ts": "2026-12-17T05:56:50.850779+00:00",
     "hours_since_last_scan": 0.0,
     "last_status": "ok",
     "last_exit_code": 0,
     "runs_last_7d": 10,
     "failed_runs_last_7d": 0,
     "last_run": {
-      "ts": "2026-12-16T21:07:12.758727+00:00",
+      "ts": "2026-12-17T05:56:50.850779+00:00",
       "mode": "shadow",
       "exit_code": 0,
       "status": "ok",
       "window_lo": 12.0,
       "window_hi": 27.0,
       "scan_min_volume": 20000.0,
-      "n_raw": 182,
+      "n_raw": 107,
       "gamma_pages": 3,
       "gamma_truncated": false,
-      "n_candidates": 20,
-      "n_illiquid": 7,
+      "n_candidates": 9,
+      "n_illiquid": 6,
       "n_book_failed": 0,
       "n_market_failed": 0,
-      "n_forecast_attempted": 13,
-      "n_forecast_ok": 13,
+      "n_forecast_attempted": 3,
+      "n_forecast_ok": 3,
       "n_forecast_failed": 0,
-      "n_open": 1,
-      "n_no_trade": 12,
+      "n_open": 0,
+      "n_no_trade": 3,
       "wiki_days_ok": 10,
-      "wiki_days_cached": 10,
+      "wiki_days_cached": 9,
       "wiki_days_failed": 0,
       "coverage_gap_hours": 0.0,
-      "duration_s": 9.8,
+      "duration_s": 9.3,
       "error": null
     },
     "evidence": {
       "last_wiki_days_ok": 10,
-      "decisions_last_14d": 183,
-      "decisions_with_evidence_last_14d": 183
+      "decisions_last_14d": 186,
+      "decisions_with_evidence_last_14d": 186
     }
   },
   "health": "ok",
